@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Future Process Designer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AI Future Process Designer</h1>
+        <p>AI-powered patient process and medical record management</p>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+            <h2>Patient Summary</h2>
+
+            <input
+                type="number"
+                id="patientId"
+                placeholder="Enter Patient ID"
+                value="1"
+            >
+
+            <button onclick="getPatientSummary()">
+                Generate AI Summary
+            </button>
+        </section>
+
+
+        <section id="result" class="result-section">
+
+            <p class="placeholder">
+                Enter a patient ID and click "Generate AI Summary"
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
