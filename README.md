@@ -80,3 +80,8 @@ AI Future Process Designer/
 ├── alembic.ini
 ├── README.md
 └── requirements.txt
+
+## System Architecture
+
+![AI Future Process Designer Architecture](architecture_diagram.png)
+
