@@ -81,7 +81,7 @@ AI Future Process Designer/
 ├── README.md
 └── requirements.txt
 
-## System Architecture
+Architecture Diagram:
+<img width="1536" height="1024" alt="Architecture" src="https://github.com/user-attachments/assets/b9c8d51d-47c0-440c-8d76-bb089fa5dab1" />
 
-![AI Future Process Designer Architecture](architecture_diagram.png)
 
