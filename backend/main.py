@@ -56,12 +56,6 @@ def get_db():
         db.close()
 
 
-@app.get("/")
-def home():
-    return {
-        "message": "AI Future Process Designer Backend is running!"
-    }
-
 @app.post("/hospitals")
 def create_hospital(
     name: str,
@@ -504,3 +498,10 @@ Rules:
             },
             "ai_error": str(e)
         }
+
+    # Serve frontend
+app.mount(
+    "/",
+    StaticFiles(directory="frontend", html=True),
+    name="frontend"
+)

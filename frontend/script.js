@@ -21,7 +21,7 @@ async function getPatientSummary() {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:8000/patients/${patientId}/ai-summary`
+            `/patients/${patientId}/ai-summary`
         );
 
         if (!response.ok) {
