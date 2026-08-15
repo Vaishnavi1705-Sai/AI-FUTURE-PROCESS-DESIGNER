@@ -83,6 +83,11 @@ AI Future Process Designer/
 
 ## Architecture Diagram
 
-![Architecture](https://github.com/user-attachments/assets/b9c8d51d-47c0-440c-8d76-bb089fa5dab1)
+https://drive.google.com/file/d/1WhxZXgics84cGqmjTQfILLBJWPauEnev/view?usp=sharing
+
+## ER Diagram
+
+https://drive.google.com/file/d/14bB-3G3AcOKjl7-xLVJX7phtH7W2aR95/view?usp=sharing
+
 
 
